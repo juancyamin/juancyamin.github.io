@@ -76,8 +76,7 @@ description: "Research papers by Juan C. Yamin, with abstracts, papers and prese
         <div>
           <p class="talk-venue">Conference on Digital Experimentation (CODE@MIT), Cambridge</p>
           <p class="talk-paper">
-            When and How to Pilot: Design Rules for Two-Wave Experiments<br>
-            <span class="metadata">November 14, 2026 · <a href="https://ide.mit.edu/events/2026-conference-on-digital-experimentation-mit-codemit/" target="_blank" rel="noopener">Conference program</a></span>
+            When and How to Pilot: Design Rules for Two-Wave Experiments
           </p>
         </div>
       </div>
