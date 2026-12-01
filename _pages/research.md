@@ -55,18 +55,20 @@ description: "Research papers by Juan C. Yamin, with abstracts, papers and prese
         <a href="mailto:juan_yamin_silva@brown.edu?subject=Two-Way%20Effects%20draft">Draft on request</a>
       </nav>
     </article></div></section><section class="content-grid"><div class="section-label"><h2>Publications</h2></div><div class="content-column"><article class="research-paper" id="birds-of-a-feather">
-      <h3 class="paper-title"><a href="https://juancyamin.github.io/files/subnational-alignment-corruption.pdf" target="_blank" rel="noopener">Birds of a Feather Collude Together: Subnational Alignment and Corruption</a></h3>
-      <p class="metadata">with Leopoldo Fergusson, Arturo Harker, and Carlos Molina</p>
-      <p class="metadata">Forthcoming, <em>American Political Science Review</em></p>
+      <h3 class="paper-title"><a href="https://doi.org/10.1017/S0003055426102093" target="_blank" rel="noopener">Birds of a Feather Collude Together: Subnational Alignment and Corruption</a></h3>
+      <p class="metadata">with Leopoldo Fergusson, Arturo Harker Roa, and Carlos Molina</p>
+      <p class="metadata"><em>American Political Science Review</em> · Published online December 1, 2026</p>
       <p class="question">Does partisan alignment across levels of government facilitate corruption?</p>
       <p class="answer">Using close elections in Colombia, we find that partisan alignment between mayors and governors increases the fabrication of “ghost” students to obtain education transfers. Actual enrollment and student performance do not improve.</p>
       <nav class="paper-links" aria-label="Birds of a Feather Collude Together: Subnational Alignment and Corruption links">
+        <a href="https://doi.org/10.1017/S0003055426102093" target="_blank" rel="noopener">Journal article</a>
         <details class="abstract"><summary>Abstract</summary>
           <div class="abstract-body"><p>
-            We examine how subnational partisan alignment influences corruption in clientelistic environments, focusing on the fabrication of “ghost” students to inflate education transfers to local governments in Colombia. Using a Regression Discontinuity Design, we find that partisan alignment between municipal mayors and departmental governors increases ghost students by 0.3 standard deviations, without improving genuine enrollment or student performance. Alignment also leads to more discretionary hiring, patronage-based outsourcing, and increased electoral fraud risk. The effects are strongest in municipalities with weaker institutions and entrenched clientelism. Alignment also raises the likelihood that mayors’ relatives are appointed to departmental posts and governors’ relatives to municipal posts, consistent with reciprocal patronage. These findings support the view that resource diversion benefits politicians with few benefits for local constituencies. Aligned politicians also experience better future electoral prospects, suggesting a breakdown in accountability. Our results highlight how clientelistic networks distort public service delivery, reinforcing the persistence of political corruption.
+            We examine how subnational partisan alignment influences corruption in clientelistic environments, focusing on the fabrication of “ghost” students to inflate education transfers to local governments in Colombia. Using a Regression Discontinuity Design, we find that partisan alignment between municipal mayors and departmental governors increases ghost students by 0.3 standard deviations, without improving genuine enrollment or student performance. Alignment also leads to more discretionary hiring, patronage-based outsourcing, and increased electoral fraud. The effects are strongest in municipalities with weaker institutions and entrenched clientelism. Alignment also raises the likelihood that mayors’ relatives are appointed to departmental posts and governors’ relatives to municipal posts, consistent with reciprocal patronage. These findings support the view that resource diversion benefits politicians with few benefits for local constituencies. Aligned politicians also experience better future electoral prospects, suggesting a breakdown in accountability. Our results highlight how clientelistic networks distort public service delivery, reinforcing the persistence of political corruption.
           </p></div>
         </details>
-        <a href="https://juancyamin.github.io/files/subnational-alignment-corruption.pdf" target="_blank" rel="noopener">PDF</a>
+        <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7B9670E088C9CD1CCBAFDA87C27E67D7/S0003055426102093a.pdf/birds-of-a-feather-collude-together-subnational-alignment-and-corruption.pdf" target="_blank" rel="noopener">PDF</a>
+        <a href="https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003055426102093/resource/name/S0003055426102093sup001.pdf" target="_blank" rel="noopener">Online appendix</a>
       </nav>
     </article></div></section><section class="content-grid"><div class="section-label"><h2>Selected presentations</h2></div><div class="content-column"><div class="presentations">
       <div class="talk">
@@ -75,7 +77,7 @@ description: "Research papers by Juan C. Yamin, with abstracts, papers and prese
           <p class="talk-venue">Conference on Digital Experimentation (CODE@MIT), Cambridge</p>
           <p class="talk-paper">
             When and How to Pilot: Design Rules for Two-Wave Experiments<br>
-            <span class="metadata">Accepted for presentation · November 13–14, 2026</span>
+            <span class="metadata">November 14, 2026 · <a href="https://ide.mit.edu/events/2026-conference-on-digital-experimentation-mit-codemit/" target="_blank" rel="noopener">Conference program</a></span>
           </p>
         </div>
       </div>

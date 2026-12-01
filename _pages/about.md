@@ -63,12 +63,13 @@ redirect_from:
         </nav>
       </article>
       <article>
-        <h3><a href="https://juancyamin.github.io/files/subnational-alignment-corruption.pdf" target="_blank" rel="noopener">Birds of a Feather Collude Together</a></h3>
-        <p class="metadata">With Leopoldo Fergusson, Arturo Harker, and Carlos Molina<br>Forthcoming, <em>American Political Science Review</em></p>
+        <h3><a href="https://doi.org/10.1017/S0003055426102093" target="_blank" rel="noopener">Birds of a Feather Collude Together</a></h3>
+        <p class="metadata">With Leopoldo Fergusson, Arturo Harker Roa, and Carlos Molina<br><em>American Political Science Review</em> (2026)</p>
         <p class="question">Does partisan alignment across levels of government facilitate corruption?</p>
         <p class="answer">Using close elections in Colombia, we find that partisan alignment between mayors and governors increases the fabrication of “ghost” students to obtain education transfers. Actual enrollment and student performance do not improve.</p>
         <nav class="paper-links" aria-label="Corruption paper links">
-          <a href="https://juancyamin.github.io/files/subnational-alignment-corruption.pdf" target="_blank" rel="noopener">Paper</a>
+          <a href="https://doi.org/10.1017/S0003055426102093" target="_blank" rel="noopener">Journal article</a>
+          <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7B9670E088C9CD1CCBAFDA87C27E67D7/S0003055426102093a.pdf/birds-of-a-feather-collude-together-subnational-alignment-and-corruption.pdf" target="_blank" rel="noopener">PDF</a>
         </nav>
       </article>
     </div>
