@@ -44,7 +44,7 @@ redirect_from:
     <div class="paper-list">
       <article>
         <h3><a href="https://juancyamin.github.io/files/poverty-targeting-with-imperfect-information.pdf" target="_blank" rel="noopener">Poverty Targeting with Imperfect Information</a></h3>
-        <p class="metadata">Best Student Paper Award, MEG 2026</p>
+        <p class="metadata">Revise and resubmit, <em>Journal of Political Economy</em><br>Best Student Paper Award, MEG 2026</p>
         <p class="question">Is it enough to target the households that look poorest?</p>
         <p class="answer">Some households look especially poor because their incomes are underestimated. I develop a targeting method that accounts for this uncertainty. In simulations, it achieves the same poverty reduction as standard targeting with 6.1 percent less spending.</p>
         <nav class="paper-links" aria-label="Poverty targeting paper links">
