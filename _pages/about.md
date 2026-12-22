@@ -26,7 +26,7 @@ redirect_from:
     </figure>
     <div class="bio">
       <p class="research-intro">I develop methods that help policymakers and researchers use data to make better decisions. My work brings together statistical decision theory, causal inference, and experimental design.</p>
-      <p class="appointment">I am a Ph.D. candidate in economics at Brown University. In September 2027, I will join the University of Oxford and Nuffield College as a Postdoctoral Research Fellow.</p>
+      <p class="appointment">I am a Ph.D. candidate in economics at Brown University. In September 2027, I will join the University of Oxford and Nuffield College as a Postdoctoral Prize Research Fellow.</p>
       <nav class="contact" aria-label="CV and contact links">
         <a href="https://juancyamin.github.io/files/Juan_Yamin_CV.pdf" target="_blank" rel="noopener">CV</a>
         <a href="mailto:juan_yamin_silva@brown.edu">Email</a>
